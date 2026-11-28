@@ -1,5 +1,3 @@
-from effects.analysis import Basic as AnalysisBasic
-from effects.base import Effect
-from effects.distortion import Distortion
+from effects import lib
 
-__all__ = ["AnalysisBasic", "Distortion", "Effect"]
+__all__ = ["lib"]

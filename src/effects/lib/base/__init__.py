@@ -1,5 +1,6 @@
 from abc import ABC, abstractmethod
 from pathlib import Path
+from typing import Any
 
 
 class Effect(ABC):
@@ -12,5 +13,5 @@ class Effect(ABC):
         pass
 
     @abstractmethod
-    def execute(self) -> None:
+    def execute(self) -> Any:
         raise NotImplementedError()

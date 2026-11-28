@@ -1,6 +1,6 @@
 from argparse import ArgumentParser, _SubParsersAction
 
-from effects.distortion import main
+from effects.lib.distortion import main
 
 
 def add_subparser(parser: _SubParsersAction[ArgumentParser]):

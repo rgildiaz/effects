@@ -1,6 +1,6 @@
 from argparse import ArgumentParser, _SubParsersAction
 
-from effects.analysis import main
+from effects.lib.analysis import main
 
 
 def add_subparser(parser: _SubParsersAction[ArgumentParser]):
