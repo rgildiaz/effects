@@ -1,5 +1,6 @@
-import effects.main as e
+# import effects.main as e
+from effects import analysis
 
 
 def main() -> None:
-    e.main()
+    analysis.main()
