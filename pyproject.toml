@@ -3,14 +3,9 @@ name = "effects"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-authors = [
-    { name = "rafi-achilleshr", email = "rafi@achilleshr.com" }
-]
+authors = [{ name = "rgildiaz", email = "rfgildiaz@gmail.com" }]
 requires-python = ">=3.14"
-dependencies = [
-    "numpy>=2.5.5",
-    "soundfile>=0.14.0",
-]
+dependencies = ["numpy>=2.5.5", "soundfile>=0.14.0"]
 
 [project.scripts]
 effects = "effects:main"
