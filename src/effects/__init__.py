@@ -1,6 +1,5 @@
-# import effects.main as e
-from effects import analysis
+from effects.analysis import Basic as AnalysisBasic
+from effects.base import Effect
+from effects.distortion import Distortion
 
-
-def main() -> None:
-    analysis.main()
+__all__ = ["AnalysisBasic", "Distortion", "Effect"]
